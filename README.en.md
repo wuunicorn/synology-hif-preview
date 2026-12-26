@@ -6,6 +6,12 @@ Browse camera .HIF files in the thumbnail view of File Station. Double-click a t
 
 Tested on DSM 7.4.1, File Station 1.4.4-2221, x86_64 and Safari on macOS. This unofficial integration modifies File Station JavaScript, its compressed copy and the asset configuration for all users. The helper checks exact file hashes. Do not bypass the checks.
 
+## Install with an agent
+
+Paste this request into your agent. An agent without terminal or browser access can guide you through each step.
+
+> Follow https://github.com/wuunicorn/synology-hif-preview/blob/main/AGENTS.md to install HIF Preview on my NAS. Communicate in English. Check compatibility first, explain the impact and rollback plan, and automate the authorized steps. Let me handle sign-in, passwords and risk prompts locally. Verify thumbnails, a newly added file and double-click preview in File Station.
+
 ## Install and restore
 
 1. Download the SPK, integrate.py and SHA256SUMS from the same release. Run `shasum -a 256 -c SHA256SUMS` and review the code before installing.
