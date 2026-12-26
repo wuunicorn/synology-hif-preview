@@ -1,5 +1,7 @@
 # Synology HIF Preview · Agent 安装与验收指南
 
+[English](AGENTS.en.md) · [中文说明](README.md)
+
 适用于 [v1.0.0](https://github.com/wuunicorn/synology-hif-preview/releases/tag/v1.0.0)。用用户的语言沟通。本文件供部署任务使用。用户只要求解释、检查、开发或审查代码时，不要安装或修改 NAS。
 
 ## 先判断能做到哪一步

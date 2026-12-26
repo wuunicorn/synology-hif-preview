@@ -8,9 +8,11 @@ Tested on DSM 7.4.1, File Station 1.4.4-2221, x86_64 and Safari on macOS. This u
 
 ## Install with an agent
 
+[Agent installation and verification guide](AGENTS.en.md)
+
 Paste this request into your agent. An agent without terminal or browser access can guide you through each step.
 
-> Follow https://github.com/wuunicorn/synology-hif-preview/blob/main/AGENTS.md to install HIF Preview on my NAS. Communicate in English. Check compatibility first, explain the impact and rollback plan, and automate the authorized steps. Let me handle sign-in, passwords and risk prompts locally. Verify thumbnails, a newly added file and double-click preview in File Station.
+> Follow https://github.com/wuunicorn/synology-hif-preview/blob/main/AGENTS.en.md to install HIF Preview on my NAS. Communicate in English. Check compatibility first, explain the impact and rollback plan, and automate the authorized steps. Let me handle sign-in, passwords and risk prompts locally. Verify thumbnails, a newly added file and double-click preview in File Station.
 
 ## Install and restore
 

@@ -9,6 +9,8 @@
 
 ## 让 Agent 帮你安装
 
+[Agent 安装与验收指南](AGENTS.md)
+
 把下面这段发给能操作终端或浏览器的 Agent。也可以让它逐步指导你操作。
 
 > 请按 https://github.com/wuunicorn/synology-hif-preview/blob/main/AGENTS.md 帮我在群晖上安装 HIF Preview。先只读检查兼容性，说明影响并确认备份和回滚方案，再执行安装。能自动完成的步骤请直接做，遇到登录、密码或风险确认时让我在本机操作。最后在 File Station 验证缩略图、新增文件和双击大图。
