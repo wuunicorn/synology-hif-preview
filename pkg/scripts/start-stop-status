@@ -1,0 +1,10 @@
+#!/bin/sh
+set -eu
+cd /var/packages/PoemHIF/target/ui
+case "$1" in
+ start) test -s worker.js && test -s libheif.js || exit 1
+  printf 'hif-10' > enabled.txt ;;
+ stop) if test -f enabled.txt; then unlink enabled.txt; fi ;;
+ status) test -f enabled.txt || exit 3 ;;
+ *) exit 1 ;;
+esac
